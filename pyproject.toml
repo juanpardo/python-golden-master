@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling >= 1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "golden-master"
+version = "0.1.0"
+authors = [
+  { name="Juan Pardo Invernón" },
+]
+description = "A small, unobtrusive and easy to use library that allows you to quickly implement golden master tests."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = [ "LICENCE" ]
+
+[project.urls]
+Homepage = "https://github.com/juanpardo/python-golden-master"
+Issues = "https://github.com/juanpardo/python-golden-master/issues"
